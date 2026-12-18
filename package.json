@@ -1,0 +1,17 @@
+{
+  "name": "ara1585-event-ticket-rights",
+  "version": "1.0.0",
+  "description": "event ticket refund and cancellation rights planner",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
