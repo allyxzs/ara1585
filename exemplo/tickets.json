@@ -1,0 +1,52 @@
+{
+  "tickets": [
+    {
+      "label": "Rock festival · GA",
+      "price": 320,
+      "fees": 48,
+      "status": "cancelled",
+      "refund_received": 320,
+      "days_notice": 14
+    },
+    {
+      "label": "Theatre play · stalls",
+      "price": 180,
+      "fees": 18,
+      "status": "postponed",
+      "refund_received": 0,
+      "days_notice": 7
+    },
+    {
+      "label": "Football derby",
+      "price": 140,
+      "fees": 35,
+      "status": "cancelled",
+      "refund_received": 0,
+      "days_notice": 2
+    },
+    {
+      "label": "Jazz night",
+      "price": 90,
+      "fees": 9,
+      "status": "attended",
+      "refund_received": 0,
+      "days_notice": 0
+    },
+    {
+      "label": "Comedy show",
+      "price": 110,
+      "fees": 22,
+      "status": "changed",
+      "refund_received": 0,
+      "days_notice": 3
+    },
+    {
+      "label": "Classical concert",
+      "price": 210,
+      "fees": 21,
+      "status": "cancelled",
+      "refund_received": 231,
+      "days_notice": 21
+    }
+  ]
+}
